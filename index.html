@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice Scientifique Pro</title>
+    <meta name="description" content="Une calculatrice scientifique moderne et performante en HTML, CSS, et JS.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display">
+                <div class="previous-operand" id="previous-operand"></div>
+                <div class="current-operand" id="current-operand">0</div>
+            </div>
+            <div class="keypad">
+                <!-- Row 1 -->
+                <button class="btn scientific" data-action="deg-rad" id="deg-rad-btn">DEG</button>
+                <button class="btn scientific" data-action="sin" id="btn-sin">sin</button>
+                <button class="btn scientific" data-action="cos" id="btn-cos">cos</button>
+                <button class="btn scientific" data-action="tan" id="btn-tan">tan</button>
+                <button class="btn control" data-action="clear">AC</button>
+
+                <!-- Row 2 -->
+                <button class="btn scientific" data-action="inv" id="inv-btn">INV</button>
+                <button class="btn scientific" data-action="sqrt">√x</button>
+                <button class="btn scientific" data-action="power">xʸ</button>
+                <button class="btn scientific" data-action="square">x²</button>
+                <button class="btn control" data-action="delete">DEL</button>
+
+                <!-- Row 3 -->
+                <button class="btn scientific" data-action="open-paren">(</button>
+                <button class="btn scientific" data-action="close-paren">)</button>
+                <button class="btn scientific" data-action="ln">ln</button>
+                <button class="btn scientific" data-action="log">log</button>
+                <button class="btn operator" data-action="divide">÷</button>
+
+                <!-- Row 4 -->
+                <button class="btn scientific" data-action="factorial">x!</button>
+                <button class="btn number" data-action="7">7</button>
+                <button class="btn number" data-action="8">8</button>
+                <button class="btn number" data-action="9">9</button>
+                <button class="btn operator" data-action="multiply">×</button>
+
+                <!-- Row 5 -->
+                <button class="btn scientific" data-action="pi">π</button>
+                <button class="btn number" data-action="4">4</button>
+                <button class="btn number" data-action="5">5</button>
+                <button class="btn number" data-action="6">6</button>
+                <button class="btn operator" data-action="subtract">−</button>
+
+                <!-- Row 6 -->
+                <button class="btn scientific" data-action="e">e</button>
+                <button class="btn number" data-action="1">1</button>
+                <button class="btn number" data-action="2">2</button>
+                <button class="btn number" data-action="3">3</button>
+                <button class="btn operator" data-action="add">+</button>
+
+                <!-- Row 7 -->
+                <button class="btn scientific" data-action="ans">ANS</button>
+                <button class="btn number" data-action="0">0</button>
+                <button class="btn number" data-action="decimal">.</button>
+                <button class="btn equals" data-action="calculate" style="grid-column: span 2;">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
